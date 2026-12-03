@@ -1,0 +1,22 @@
+#SqlListSection {
+    background: var(--light98);
+    color: var(--dark11);
+}
+
+#SqlList {
+
+}
+
+#SqlListElement {
+    background: var(--light93);
+    color: var(--dark11);
+
+    width: fit-content;
+
+    margin: 0.25%;
+}
+
+#SqlListElement:hover {
+    background: var(--light98);
+    cursor: default;
+}
