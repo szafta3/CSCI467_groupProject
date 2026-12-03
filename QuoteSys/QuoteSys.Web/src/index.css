@@ -1,0 +1,30 @@
+:root {
+  --light98: #FAEBD7FF;
+  --light93: #eddfcc;
+  --light88: #e0d2c1;
+  --light83: #d4c7b6;
+  
+  --dark26: #424242;
+  --dark21: #363636;
+  --dark16: #292929;
+  --dark11: #1c1c1c;
+  
+  color: var(--dark16);
+  background: var(--light93);
+}
+
+
+#ProjectHeader, #SqlListSection, #SqlListElement, #headerMenuElement {
+  border: 1px solid var(--dark16);
+  border-radius: 15px;
+
+  padding: 1%;
+}
+
+#ProjectHeaderList, #SqlList {
+  list-style-type: none;
+}
+
+#ProjectHeader {
+  background: var(--light98);
+}

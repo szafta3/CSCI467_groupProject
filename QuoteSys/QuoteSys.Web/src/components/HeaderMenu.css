@@ -1,0 +1,23 @@
+
+#headerMenuList {
+    display: flex;
+    
+    flex-direction: row;
+    
+    margin-top: 0.5%;
+    margin-bottom: 0.5%;
+    
+    padding-left: 1%;
+}
+
+#headerMenuElement {
+    background-color: var(--light93);
+    color: var(--dark16);
+    
+    height: fit-content;
+}
+
+#headerMenuElement:hover {
+    background-color: var(--light98);
+    cursor: pointer;
+}
