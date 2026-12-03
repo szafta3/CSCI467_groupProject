@@ -21,7 +21,10 @@ High-level activities:
 - [ ] Evolution(?)
 	- 11 — Evolution
 
-- **software process model**: ?
+- **software process model**: ~~?~~
+[26-12-03, 12:34 am] -- Nick
+- Given the nature of the assignment and the imminent due date, (agile) waterfall development is probably what this would be categorized under.
+
 - **app type:** interactive transaction-based app
 	- applications that execute on a remote computer and are accessed by users from their own PCs or terminals. these include web applications such as e-commerce applications
 - **architectural design**: repository
