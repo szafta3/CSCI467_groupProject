@@ -1,3 +1,7 @@
+[26: 12-03, 3:29 pm]
+- If you'd like to run the website yourself, go to `package.json` and there'll (hopefully) be a "run" icon next to the "dev" script. After running, your browser should open it up automatically, otherwise copy and paste the URL specified in the terminal output.
+
+
 ✧ To clarify: I do not imagine we’ll be able to do everything on this list, especially since I don’t really know *how* to do some stuff. ✧ 
 ✧ But anything is better than nothing, so let’s see how far along we can go. ✧ 
 
