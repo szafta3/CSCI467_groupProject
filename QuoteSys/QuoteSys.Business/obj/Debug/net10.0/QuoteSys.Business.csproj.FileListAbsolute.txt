@@ -1,0 +1,12 @@
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/bin/Debug/net10.0/QuoteSys.Business.deps.json
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/bin/Debug/net10.0/QuoteSys.Business.dll
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/bin/Debug/net10.0/QuoteSys.Business.pdb
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.AssemblyInfoInputs.cache
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.AssemblyInfo.cs
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.csproj.CoreCompileInputs.cache
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.dll
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/refint/QuoteSys.Business.dll
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.pdb
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/ref/QuoteSys.Business.dll
+/Users/nicholasc/RiderProjects/GroupProjectRef/QuoteSys.Business/obj/Debug/net10.0/QuoteSys.Business.csproj.AssemblyReference.cache
