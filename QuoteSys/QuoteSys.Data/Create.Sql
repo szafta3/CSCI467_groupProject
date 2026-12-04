@@ -31,12 +31,14 @@ create table if not exists Associate
     Commission  real
 );
 
+
 -- LineItem(LineItemId, Description, Amount)
 create table if not exists LineItem
 (
     LineItemId integer not null unique
         constraint Associate_pk
             primary key autoincrement,
+    QuoteId    integer references Quote(QuoteId),
     Description text,
     Amount real
 );
@@ -47,6 +49,7 @@ create table if not exists SecretNote
     SecretNoteId integer not null unique
         constraint Associate_pk
             primary key autoincrement,
+    QuoteId    integer references Quote(QuoteId),
     Description text
 );
 
@@ -72,8 +75,6 @@ create table if not exists Quote
             primary key autoincrement,
     AssociateId  int references Associate(AssociateId),
     CustomerId   int references Customer(CustomerId),
-    LineItemId   int references LineItem(LineItemId),
-    SecretNoteId int references SecretNote(SecretNoteId),
     IsPercent   blob,
     Discount    real,
     Status      text,
