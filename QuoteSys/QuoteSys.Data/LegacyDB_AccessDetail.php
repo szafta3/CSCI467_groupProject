@@ -14,5 +14,4 @@
     $Legacy_name = 'csci467';
     $Legacy_user = 'student';
     $Legacy_passwd = 'student';
-
 ?>
